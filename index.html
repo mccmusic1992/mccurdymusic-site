@@ -29,8 +29,8 @@
      Cover yellow on the covers; white interior pages in black plus one spot blue. */
   :root {
     color-scheme: light;
-    --cover: #F3C318;
-    --cover-deep: #E2B000;
+    --cover: #F4DE92;
+    --cover-deep: #E9CB6A;
     --ink: #1B1A17;
     --ink-2: #47433B;
     --on-cover-2: #3B3214;
@@ -160,7 +160,7 @@
     display: inline-flex; flex-direction: column; margin-top: 30px; padding: 10px 18px 12px;
     background: var(--ink); color: var(--cover); font-family: var(--display); line-height: 1.1; min-width: 220px;
   }
-  .stamp small { font-size: 0.82rem; font-weight: 500; color: #F7DC79; }
+  .stamp small { font-size: 0.82rem; font-weight: 500; color: #EADBA8; }
   .stamp b { font-size: 1.6rem; font-weight: 700; }
   .stamp b.swap { animation: stamp .32s cubic-bezier(.2, .8, .2, 1); }
   @keyframes stamp { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
@@ -175,6 +175,7 @@
     display: flex; justify-content: space-between; gap: 8px; align-items: baseline;
   }
   .ed-grid li { display: flex; }
+  .ed-grid li.wide { grid-column: 1 / -1; }
   .ed-grid button { flex-wrap: wrap; height: 100%; }
   .ed-grid button small { font-size: 0.78rem; color: var(--ink-2); font-weight: 500; white-space: nowrap; }
   .ed-grid button:hover { border-color: var(--ink); }
@@ -432,12 +433,7 @@
           <li><button type="button" data-inst="Clarinet" aria-pressed="false">Clarinet</button></li>
           <li><button type="button" data-inst="Saxophone" aria-pressed="true">Saxophone <small>through advanced</small></button></li>
           <li><button type="button" data-inst="Oboe or bassoon" aria-pressed="false">Oboe or bassoon</button></li>
-          <li><button type="button" data-inst="Trumpet" aria-pressed="false">Trumpet</button></li>
-          <li><button type="button" data-inst="Horn" aria-pressed="false">Horn</button></li>
-          <li><button type="button" data-inst="Trombone" aria-pressed="false">Trombone</button></li>
-          <li><button type="button" data-inst="Euphonium or tuba" aria-pressed="false">Euphonium or tuba</button></li>
-          <li><button type="button" data-inst="Percussion" aria-pressed="false">Percussion</button></li>
-          <li><button type="button" data-inst="Jazz improvisation" aria-pressed="false">Jazz improvisation</button></li>
+          <li class="wide"><button type="button" data-inst="Jazz improvisation" aria-pressed="false">Jazz improvisation</button></li>
         </ul>
         <button class="btn primary" type="button" id="askBtn" onclick="goContact('lessons')">Ask about saxophone lessons</button>
       </div>
